@@ -7298,7 +7298,7 @@ const SUPPORTING_ARCHIVE_PDF_ITEMS: SupportingArchivePdfItem[] = [
     thumbnailDesktop: "/Content_Writing_Preview_desktop.png",
     thumbnailMobile: "/Content_Writing_Preview_mobile.png",
     description:
-      "An interactive persuasive article, exploring the integration of the visual novel format with the genre of creative nonfiction. Explores limitations of written formats while highlighting opportunities to add interactive elements. How can we enhance a reader's experience, while keeping the content grounded in truth?",
+      "An interactive persuasive article. Uses the integration of the visual novel format with the genre of creative nonfiction. Explores limitations of written formats to highlight opportunities for interactive elements. How can we enhance a reader's experience, while keeping the content grounded in truth?",
   },
   {
     id: "cnf-media-literary",
@@ -7412,7 +7412,7 @@ const SHOWCASE_WRITING_TAB_FEATURED_ORDER = [
     thumbnailDesktop: "/Narrative_Design_Preview_desktop.png",
     thumbnailMobile: "/Narrative_Design_Preview_mobile.png",
     previewBorder: "white",
-    description: "When the Underground is overhauled by an unknown entity, a lone girl faces one of the most important decisions of her life.\n\nUNDERTALE: Forever Home Edition is a narrative-driven game based on UNDERTALE by Toby Fox.",
+    description: "A narrative-driven game based on UNDERTALE by Toby Fox.\n\nWhen the Underground is overhauled by an unknown entity, a lone girl faces one of the most important decisions of her life.",
   },
   SUPPORTING_ARCHIVE_PDF_ITEMS.find((x) => x.id === "cnf-critical-essay")!,
   SUPPORTING_ARCHIVE_PDF_ITEMS.find((x) => x.id === "cnf-media-literary")!,
