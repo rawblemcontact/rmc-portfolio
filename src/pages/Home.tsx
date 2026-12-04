@@ -12906,7 +12906,7 @@ const SKILLS_MAJOR_CATEGORIES: {
     panels: [
       { title: "WRITING & NARRATIVE", titleCase: "Writing & Narrative", subtitle: "Core Competency", items: ["Content Writing", "Content Editing", "Proofreading", "Storytelling", "Narrative Development"] },
       { title: "SOCIAL & MEDIA", titleCase: "Social & Media", subtitle: "Core Competency", items: ["Digital Media Coordination", "Social Media Operations", "Audience Engagement", "Content Production", "Visual Communication"] },
-      { title: "RESEARCH & COLLABORATION", titleCase: "Research & Collaboration", subtitle: "Professional Discipline", items: ["Research", "Fact-Checking", "Time Management", "Team Collaboration", "Independent Work"] },
+      { title: "RESEARCH & COLLABORATION", titleCase: "Research & Collaboration", subtitle: "Professional Discipline", items: ["Research", "Fact-Checking", "Time Management", "Team Collaboration", "AI Literacy"] },
     ],
   },
   {
@@ -13228,7 +13228,7 @@ const SKILLS_DATA = {
           "Fact-Checking",
           "Time Management",
           "Team Collaboration",
-          "Independent Work",
+          "AI Literacy",
         ],
       },
     ],
@@ -13374,7 +13374,7 @@ const CORE_SUBSKILLS_CATEGORIES: {
       { label: "Fact-Checking", Icon: IconCertificate },
       { label: "Time Management", Icon: IconClock },
       { label: "Team Collaboration", Icon: IconUsers },
-      { label: "Independent Work", Icon: IconUser },
+      { label: "AI Literacy", Icon: IconUser },
     ],
   },
 ];
