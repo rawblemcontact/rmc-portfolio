@@ -6981,8 +6981,8 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "RAWBLEM.com",
         selectorSubtitle: "Portfolio Website (2026)",
         detailOverview:
-          "The website you are viewing right now!\n\nShowcases selected works and career highlights across multiple disciplines, including writing, content production, and social media.\n\nThis project was completed over a one-year development period.\n\nMinimalist, modern, and editorial design with a five-hue colour scheme (red, yellow, blue, green, violet).\n\nFeatures:\n- Single-page application with fluid client-side navigation\n- Fully navigable Main Menu and Side Menu with explorable sections\n- Responsive viewport-specific designs for desktop, mobile, and tablet\n- Smooth interactive web elements using Framer Motion (page transitions, CTA buttons, text, etc.)\n- Featured Writing Showcase: Tab System\n- Built-in Lightbox Gallery\n- Built-in Media Player\n- Built-in PDF Reader\n\nThis project combines my existing knowledge of writing, visual design, animation, UX/UI, coding and AI to create a deeply customized portfolio experience. It also serves as a case study on how AI-assisted workflows (as opposed to fully AI-generated) can be implemented into creative projects while preserving human-led creative direction and technical oversight. Given this, it is important to distinguish which aspects of development were independently executed, and which aspects were AI-assisted.\n\nIndependent Creative Development\n\nThese aspects of the website were personally conceptualized, curated, directed, and refined over hundreds of hours, including:\n\n- Visual Design and Editing\n- Written Content and Editing\n- Layout Design\n- Art Direction\n- Motion/Animation Direction\n- Information Architecture\n- UX/UI Concept and Direction\n\nIndependent Technical Development\n\nAdditional tasks and responsibilities included:\n\n- Project Management\n- Development Environment Setup\n- GitHub and Vercel workflow configuration\n- Site Deployment and Launch\n- Website and Cross-Device Testing\n- Direction, review, and approval of all AI-assisted programming tasks\n\n\nAI-Assisted Development\n\nFor specific programming tasks, agentic AI tools were implemented for:\n\n- Complex animation coding (human-directed, AI-assisted)\n- Project code scaffolding (tech stack, file structure, etc.)\n- Responsiveness checks \n- Custom development tools (e.g., in-browser grid/ruler toggles, element positioning tools, etc.)\n- Debugging, code refinement, and optimization",
-        detailRole: "Creative Director\nVisual Designer\nContent Writer\nVideo Editor\nAnimation Director and Editor\nWeb Developer (AI-Assisted)",
+          "The website you're viewing right now!\n\nShowcases selected works and career highlights across multiple disciplines, including writing, content production, and social media.\n\nThis project was completed over a one-year development period.\n\nMinimalist, modern, and editorial design with a five-hue colour scheme (red, yellow, blue, green, violet).\n\nFeatures:\n- Single-page application with fluid client-side navigation\n- Fully navigable Main Menu and Side Menu with explorable sections\n- Responsive viewport-specific designs for desktop, mobile, and tablet\n- Smooth interactive web elements using Framer Motion (page transitions, CTA buttons, text, etc.)\n- Featured Writing Showcase: Tab System\n- Built-in Lightbox Gallery\n- Built-in Media Player\n- Built-in PDF Reader\n\nThis project combines my existing knowledge of writing, visual design, animation, UX/UI, coding and AI to create a deeply customized portfolio experience. It also serves as a case study on how AI-assisted workflows (as opposed to fully AI-generated) can be implemented into creative projects while preserving human-led creative direction and technical oversight. Given this, it is important to distinguish which aspects of development were independently executed, and which aspects were AI-assisted.\n\nIndependent Creative Development\n\nThese aspects of the website were personally conceptualized, curated, directed, and refined over hundreds of hours, including:\n\n- Visual Design and Editing\n- Written Content and Editing\n- Layout Design\n- Art Direction\n- Motion/Animation Direction and Editing\n- Information Architecture\n- UX/UI Direction and Design\n\nIndependent Technical Development\n\nAdditional tasks and responsibilities included:\n\n- Project Management\n- Development Environment Setup\n- GitHub and Vercel workflow configuration\n- Site Deployment and Launch\n- Website and Cross-Device Testing\n- Direction, review, and approval of all AI-assisted programming tasks\n\nAI-Assisted Development\n\nFor specific programming tasks, agentic AI tools were implemented for:\n\n- Complex animation coding (human-directed, AI-assisted)\n- Project code scaffolding (tech stack, file structure, etc.)\n- Responsiveness checks\n- Custom developer tools (e.g., in-browser grid/ruler toggles, element positioning tools, etc.)\n- Debugging, code refinement, and optimization",
+        detailRole: "Creative Director\nVisual Designer\nContent Writer\nVideo Editor\nAnimation Director and Editor\nUX/UI Director and Designer\nWeb Developer (AI-Assisted)",
         detailTools: [
           "Software:",
           "Photoshop",
@@ -7013,11 +7013,11 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
     thumbnail: "/slaywirethumb.png",
     focalPoint: "50% 40%",
     detailOverview:
-      "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\nWhen lightning strikes a broken robot to life, Machina DE must survive a world without humanity.\n\nSLAYWIRE is an indie game project, planned for release on Windows.",
+      "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\n\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
     detailRole:
-      "Creative Director\nGame Developer\nWriter\nAnimator\nVisual artist\nComposer",
+      "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
     detailTools: [
-      "GameMaker Studio 2 or Godot",
+      "GameMaker Studio 2",
       "Clip Studio Paint",
       "Procreate",
       "Photoshop/GIMP",
@@ -7034,11 +7034,11 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Cover Art",
         selectorSubtitle: "(2022)",
         detailOverview:
-          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\nWhen lightning strikes a broken robot to life, Machina DE must survive a world without humanity.\n\nSLAYWIRE is an indie game project, planned for release on Windows.",
+          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\n\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
-          "Creative Director\nGame Developer\nWriter\nAnimator\nVisual artist\nComposer",
+          "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
-          "GameMaker Studio 2 or Godot",
+          "GameMaker Studio 2",
           "Clip Studio Paint",
           "Procreate",
           "Photoshop/GIMP",
@@ -7055,11 +7055,11 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Logo Art",
         selectorSubtitle: "(2022)",
         detailOverview:
-          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\nWhen lightning strikes a broken robot to life, Machina DE must survive a world without humanity.\n\nSLAYWIRE is an indie game project, planned for release on Windows.",
+          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\n\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
-          "Creative Director\nGame Developer\nWriter\nAnimator\nVisual artist\nComposer",
+          "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
-          "GameMaker Studio 2 or Godot",
+          "GameMaker Studio 2",
           "Clip Studio Paint",
           "Procreate",
           "Photoshop/GIMP",
@@ -7076,11 +7076,11 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #1",
         selectorSubtitle: "(2023)",
         detailOverview:
-          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\nWhen lightning strikes a broken robot to life, Machina DE must survive a world without humanity.\n\nSLAYWIRE is an indie game project, planned for release on Windows.",
+          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\n\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
-          "Creative Director\nGame Developer\nWriter\nAnimator\nVisual artist\nComposer",
+          "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
-          "GameMaker Studio 2 or Godot",
+          "GameMaker Studio 2",
           "Clip Studio Paint",
           "Procreate",
           "Photoshop/GIMP",
@@ -7097,11 +7097,11 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #2",
         selectorSubtitle: "(2023)",
         detailOverview:
-          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\nWhen lightning strikes a broken robot to life, Machina DE must survive a world without humanity.\n\nSLAYWIRE is an indie game project, planned for release on Windows.",
+          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\n\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
-          "Creative Director\nGame Developer\nWriter\nAnimator\nVisual artist\nComposer",
+          "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
-          "GameMaker Studio 2 or Godot",
+          "GameMaker Studio 2",
           "Clip Studio Paint",
           "Procreate",
           "Photoshop/GIMP",
@@ -7118,11 +7118,11 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #3",
         selectorSubtitle: "(2023)",
         detailOverview:
-          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\nWhen lightning strikes a broken robot to life, Machina DE must survive a world without humanity.\n\nSLAYWIRE is an indie game project, planned for release on Windows.",
+          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\n\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
-          "Creative Director\nGame Developer\nWriter\nAnimator\nVisual artist\nComposer",
+          "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
-          "GameMaker Studio 2 or Godot",
+          "GameMaker Studio 2",
           "Clip Studio Paint",
           "Procreate",
           "Photoshop/GIMP",
@@ -7139,11 +7139,11 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #4",
         selectorSubtitle: "(2023)",
         detailOverview:
-          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\nWhen lightning strikes a broken robot to life, Machina DE must survive a world without humanity.\n\nSLAYWIRE is an indie game project, planned for release on Windows.",
+          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\n\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
-          "Creative Director\nGame Developer\nWriter\nAnimator\nVisual artist\nComposer",
+          "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
-          "GameMaker Studio 2 or Godot",
+          "GameMaker Studio 2",
           "Clip Studio Paint",
           "Procreate",
           "Photoshop/GIMP",
@@ -7160,11 +7160,11 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #5",
         selectorSubtitle: "(2024)",
         detailOverview:
-          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\nWhen lightning strikes a broken robot to life, Machina DE must survive a world without humanity.\n\nSLAYWIRE is an indie game project, planned for release on Windows.",
+          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\n\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
-          "Creative Director\nGame Developer\nWriter\nAnimator\nVisual artist\nComposer",
+          "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
-          "GameMaker Studio 2 or Godot",
+          "GameMaker Studio 2",
           "Clip Studio Paint",
           "Procreate",
           "Photoshop/GIMP",
@@ -7181,11 +7181,11 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #6",
         selectorSubtitle: "(2024)",
         detailOverview:
-          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\nWhen lightning strikes a broken robot to life, Machina DE must survive a world without humanity.\n\nSLAYWIRE is an indie game project, planned for release on Windows.",
+          "<em>\"Deep within the Iron Sleep, the MACHINA awake.\"</em>\n\n\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
-          "Creative Director\nGame Developer\nWriter\nAnimator\nVisual artist\nComposer",
+          "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
-          "GameMaker Studio 2 or Godot",
+          "GameMaker Studio 2",
           "Clip Studio Paint",
           "Procreate",
           "Photoshop/GIMP",
@@ -7298,7 +7298,7 @@ const SUPPORTING_ARCHIVE_PDF_ITEMS: SupportingArchivePdfItem[] = [
     thumbnailDesktop: "/Content_Writing_Preview_desktop.png",
     thumbnailMobile: "/Content_Writing_Preview_mobile.png",
     description:
-      "An interactive persuasive article, exploring the integration of the visual novel format with the genre of creative nonfiction. Uses limitations of the written format to highlight interactivity, and its ability to enhance the reader's experience, while keeping the content grounded in truth.",
+      "An interactive persuasive article, exploring the integration of the visual novel format with the genre of creative nonfiction. Explores limitations of written formats while highlighting opportunities to add interactive elements. How can we enhance a reader's experience, while keeping the content grounded in truth?",
   },
   {
     id: "cnf-media-literary",
@@ -7309,7 +7309,7 @@ const SUPPORTING_ARCHIVE_PDF_ITEMS: SupportingArchivePdfItem[] = [
     thumbnailDesktop: "/Media_Analysis_Preview_desktop.png",
     thumbnailMobile: "/Media_Analysis_Preview_mobile.png",
     description:
-      "A written analysis on <em>Omori</em>: An indie psychological-horror game developed by OMOCAT (2020). Explores how horror elements and narrative-based game mechanics can be used to destigmatize mental health disorders.",
+      "A written analysis on <em>Omori</em>: An indie psychological-horror game developed by OMOCAT (2020). Explores how horror elements and narrative-based game mechanics help destigmatize mental health struggles.",
   },
   {
     id: "cnf-critical-essay",
@@ -7412,7 +7412,7 @@ const SHOWCASE_WRITING_TAB_FEATURED_ORDER = [
     thumbnailDesktop: "/Narrative_Design_Preview_desktop.png",
     thumbnailMobile: "/Narrative_Design_Preview_mobile.png",
     previewBorder: "white",
-    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.\n\nSed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    description: "When the Underground is overhauled by an unknown entity, a lone girl faces one of the most important decisions of her life.\n\nUNDERTALE: Forever Home Edition is a narrative-driven game based on UNDERTALE by Toby Fox.",
   },
   SUPPORTING_ARCHIVE_PDF_ITEMS.find((x) => x.id === "cnf-critical-essay")!,
   SUPPORTING_ARCHIVE_PDF_ITEMS.find((x) => x.id === "cnf-media-literary")!,
