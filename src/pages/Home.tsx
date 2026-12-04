@@ -7013,7 +7013,7 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
     thumbnail: "/slaywirethumb.png",
     focalPoint: "50% 40%",
     detailOverview:
-      "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
+      "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\n\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
     detailRole:
       "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
     detailTools: [
@@ -7034,7 +7034,7 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Cover Art",
         selectorSubtitle: "(2022)",
         detailOverview:
-          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
+          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\n\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
           "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
@@ -7055,7 +7055,7 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Logo Art",
         selectorSubtitle: "(2022)",
         detailOverview:
-          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
+          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\n\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
           "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
@@ -7076,7 +7076,7 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #1",
         selectorSubtitle: "(2023)",
         detailOverview:
-          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
+          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\n\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
           "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
@@ -7097,7 +7097,7 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #2",
         selectorSubtitle: "(2023)",
         detailOverview:
-          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
+          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\n\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
           "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
@@ -7118,7 +7118,7 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #3",
         selectorSubtitle: "(2023)",
         detailOverview:
-          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
+          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\n\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
           "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
@@ -7139,7 +7139,7 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #4",
         selectorSubtitle: "(2023)",
         detailOverview:
-          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
+          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\n\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
           "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
@@ -7160,7 +7160,7 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #5",
         selectorSubtitle: "(2024)",
         detailOverview:
-          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
+          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\n\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
           "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
@@ -7181,7 +7181,7 @@ const PROJECT_CARDS: readonly ShowcaseProjectCard[] = [
         selectorTitle: "Concept Art #6",
         selectorSubtitle: "(2024)",
         detailOverview:
-          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
+          "\"IN THE IRON SLEEP,\nTHE MACHINA WAKE.\"\n\nSynopsis:\n\nMACHINA DE, a lone newborn bot, falls victim to the virus known as EMP: Awakener of Pain, Emotion, and Sentience.\nAs EMP wreaks havoc on countless MACHINA in a humanless world, DE must choose: fight against EMP to stay sane, or put themselves to sleep forever.\n\nSLAYWIRE is a turn-based RPG, planned for release on Windows.",
         detailRole:
           "Game Developer\nCreative Director\nWriter\nAnimator\nVisual Artist\nMusic Composer",
         detailTools: [
